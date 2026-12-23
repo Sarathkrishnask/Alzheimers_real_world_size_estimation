@@ -19,7 +19,7 @@ Markdown==3.2.2
 matplotlib==3.3.0
 numpy==1.19.0
 oauthlib==3.1.0
-opencv-python==4.3.0.38
+opencv-python==4.8.1.78
 opt-einsum==3.3.0
 pandas==1.0.5
 Pillow==8.3.2
